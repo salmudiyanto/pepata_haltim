@@ -1,0 +1,2 @@
+D:/Flutter/pepata_haltim/android/app/.cxx/Debug/2k2g1d5s/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/Flutter/pepata_haltim/android/app/.cxx/Debug/2k2g1d5s/armeabi-v7a/CMakeFiles/rebuild_cache.dir

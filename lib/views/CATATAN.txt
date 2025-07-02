@@ -1,0 +1,43 @@
+**pengajuan**
+nama sub unit
+no pengantar
+tgl pengantar
+no sp2d
+tgl sp2d
+jumlah sp2d
+
+
+**penetapan**
+nama sub unit
+jenis
+tgl terima
+no urut
+no sspd
+tgl sspd
+petugas loket
+jumlah pentapan
+rincian penetapan
+total pad
+
+Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    children: [
+                                      Padding(
+                                        padding: const EdgeInsets.all(8.0),
+                                        child: TextFormField(
+                                          decoration: InputDecoration(
+                                            labelText:
+                                                "Email Address", // Label yang mengambang
+                                            floatingLabelBehavior:
+                                                FloatingLabelBehavior
+                                                    .auto, // Label mengambang otomatis
+                                            border: OutlineInputBorder(
+                                              borderRadius:
+                                                  BorderRadius.circular(8.0),
+                                            ),
+                                          ),
+                                        ),
+                                      ),
+                                    ],
+                                  ),
