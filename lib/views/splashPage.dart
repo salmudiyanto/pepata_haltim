@@ -42,7 +42,8 @@ class _IntroPageState extends State<IntroPage> {
 
   void _onIntroEnd(context) {
     Navigator.pushNamedAndRemoveUntil(
-        context, AppRoutes.loginScreen, (route) => false);
+        // context, AppRoutes.loginScreen, (route) => false);
+        context, AppRoutes.preloginScreen, (route) => false);
   }
 
   Widget _buildImage(String assetName, [double width = 350]) {

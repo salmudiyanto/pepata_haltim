@@ -34,11 +34,11 @@ class AppConstants {
   //     "http://cloud.haltimkab.net:83/pepata/public/sspd/";
 
   static const String alamatURL =
-      "http://192.168.137.1/pepata-haltim_web/public/api/";
+      "http://192.168.1.9:8080/pepata-haltim_web/public/api/";
   static const String dokumenLink =
-      "http://192.168.137.1/pepata-haltim_web/public/sptpd/";
+      "http://192.168.1.9:8080/pepata-haltim_web/public/sptpd/";
   static const String dokumenLinkSSPD =
-      "http://192.168.137.1/pepata-haltim_web/public/sspd/";
+      "http://192.168.1.9:8080/pepata-haltim_web/public/sspd/";
 }
 
 class SizeConfig {

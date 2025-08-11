@@ -4,6 +4,7 @@ import 'package:pepata_haltim/routes.dart';
 import 'package:pepata_haltim/views/homePage.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:pepata_haltim/views/loginPage.dart';
+import 'package:pepata_haltim/views/preloginPage.dart';
 import 'package:pepata_haltim/views/splashPage.dart';
 
 void main() async {
@@ -26,6 +27,7 @@ class MyApp extends StatelessWidget {
       routes: {
         AppRoutes.homeScreen: (context) => const HomePageSceen(),
         AppRoutes.loginScreen: (context) => const LoginScreen(),
+        AppRoutes.preloginScreen: (context) => const PreLoginPage(),
         AppRoutes.splashScreen: (context) => const SplashPage(),
       },
     );
