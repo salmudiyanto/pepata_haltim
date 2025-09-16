@@ -26,19 +26,19 @@ class AppConstants {
     r'^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$#!%*?&_])[A-Za-z\d@#$!%*?&_].{7,}$',
   );
 
-  // static const String alamatURL =
-  //     "http://cloud.haltimkab.net:83/pepata/public/api/";
-  // static const String dokumenLink =
-  //     "http://cloud.haltimkab.net:83/pepata/public/sptpd/";
-  // static const String dokumenLinkSSPD =
-  //     "http://cloud.haltimkab.net:83/pepata/public/sspd/";
-
   static const String alamatURL =
-      "http://192.168.1.9:8080/pepata-haltim_web/public/api/";
+      "http://cloud.haltimkab.net:83/pepata/public/api/";
   static const String dokumenLink =
-      "http://192.168.1.9:8080/pepata-haltim_web/public/sptpd/";
+      "http://cloud.haltimkab.net:83/pepata/public/sptpd/";
   static const String dokumenLinkSSPD =
-      "http://192.168.1.9:8080/pepata-haltim_web/public/sspd/";
+      "http://cloud.haltimkab.net:83/pepata/public/sspd/";
+
+  // static const String alamatURL =
+  //     "http://192.168.1.9:8080/pepata-haltim_web/public/api/";
+  // static const String dokumenLink =
+  //     "http://192.168.1.9:8080/pepata-haltim_web/public/sptpd/";
+  // static const String dokumenLinkSSPD =
+  //     "http://192.168.1.9:8080/pepata-haltim_web/public/sspd/";
 }
 
 class SizeConfig {

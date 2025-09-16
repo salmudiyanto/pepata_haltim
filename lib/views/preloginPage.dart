@@ -1,6 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:pepata_haltim/routes.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class PreLoginPage extends StatefulWidget {
   const PreLoginPage({super.key});
@@ -53,45 +55,86 @@ class _PreLoginPageState extends State<PreLoginPage> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  const SizedBox(height: 180),
+                  SizedBox(height: sizeScreen.height * .3),
                   SizedBox(
                     width: sizeScreen.width * 0.6,
                     child: ElevatedButton(
-                      onPressed: () {
-                        // Arahkan ke halaman login admin
-                        print('Login Admin');
+                      onPressed: () async {
+                        final Uri url = Uri.parse('http://cloud.haltimkab.net:83/pepata_umum/public/');
+                        try {
+                          if (await canLaunchUrl(url)) {
+                            await launchUrl(url, mode: LaunchMode.externalApplication);
+                          } else {
+                            // Tampilkan alasan kenapa gagal
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              const SnackBar(
+                                content: Text('Tidak bisa membuka URL. Pastikan format benar dan koneksi internet aktif.'),
+                                backgroundColor: Colors.red,
+                              ),
+                            );
+                          }
+                        } catch (e) {
+                          ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(
+                            content: Text('Gagal membuka URL. Error: ${e.toString()}'),
+                            backgroundColor: Colors.red,
+                          ),
+                        );
+                        // print('Error details: $e');
+                        }
                       },
                       style: ElevatedButton.styleFrom(
                         padding: const EdgeInsets.symmetric(vertical: 14),
-                        backgroundColor: Colors.blue,
+                        backgroundColor: Color(0xFF16387A),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(10),
                         ),
                       ),
-                      child: const Text(
-                        'UMUM',
-                        style: TextStyle(fontSize: 16, color: Colors.white),
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Image.asset('assets/images/icon_umum.png',
+                          width: sizeScreen.width * .05 ,
+                          height: sizeScreen.height * .05,),
+                          SizedBox(width: 8,),
+                          const Text(
+                            'UMUM',
+                            style: TextStyle(fontSize: 16, color: Colors.white),
+                          ),
+                        ],
                       ),
                     ),
                   ),
-                  const SizedBox(height: 80),
+                  SizedBox(height: sizeScreen.height * .1),
                   SizedBox(
                     width: sizeScreen.width * 0.6,
                     child: ElevatedButton(
                       onPressed: () {
-                        // Arahkan ke halaman login admin
-                        print('Login Admin');
+                        Navigator.pushNamedAndRemoveUntil(
+        context, AppRoutes.loginScreen, (route) => false);
+        // context, AppRoutes.preloginScreen, (route) => false);
                       },
                       style: ElevatedButton.styleFrom(
                         padding: const EdgeInsets.symmetric(vertical: 14),
-                        backgroundColor: Colors.blue,
+                        backgroundColor: Color(0xFF47BFCD),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(10),
                         ),
                       ),
-                      child: const Text(
-                        'OPD',
-                        style: TextStyle(fontSize: 16, color: Colors.white),
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Image.asset('assets/images/icon.png',
+                          width: sizeScreen.width * .05 ,
+                          height: sizeScreen.height * .05,),
+                          const SizedBox(width: 8,)
+,                          const Text(
+                            'OPD',
+                            style: TextStyle(fontSize: 16, color: Colors.white),
+                          ),
+                        ],
                       ),
                     ),
                   ),

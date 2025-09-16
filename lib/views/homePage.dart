@@ -71,7 +71,7 @@ class _HomePageSceenState extends State<HomePageSceen> {
   List restoranJson = [];
   List pendataanJson = [];
   List<SelectedListItem> itemsResto = [];
-  String currentVersion = "8.0.0";
+  String currentVersion = "9.0.0";
   int compareVersions(String v1, String v2) {
     List<int> v1Parts = v1.split('.').map(int.parse).toList();
     List<int> v2Parts = v2.split('.').map(int.parse).toList();
